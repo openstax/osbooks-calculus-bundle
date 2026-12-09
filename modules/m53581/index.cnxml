@@ -549,7 +549,7 @@
           <m:mo>(</m:mo>
           <m:mi>x</m:mi>
            <m:mo stretchy="false">)</m:mo>
-        </m:mrow>
+        </m:mrow><m:mo stretchy="false">)</m:mo>
         <m:mspace width="0.1em"/>
         <m:mtext>tan</m:mtext>
         <m:mspace width="0.1em"/>
