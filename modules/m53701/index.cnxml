@@ -1103,12 +1103,12 @@ The equilibrium solutions are <m:math><m:mrow><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>
 </exercise>
 <exercise id="fs-id1170571021712">
 <problem id="fs-id1170571021714">
-<para id="fs-id1170571021716"><emphasis effect="bold">[T]</emphasis> By hand or by calculator or computer, approximate the solution using Euler’s Method at <m:math><m:mrow><m:mi>t</m:mi><m:mo>=</m:mo><m:mn>10</m:mn></m:mrow></m:math> using <m:math><m:mrow><m:mi>h</m:mi><m:mo>=</m:mo><m:mn>5</m:mn><m:mo>.</m:mo></m:mrow></m:math></para>
+<para id="fs-id1170571021716"><emphasis effect="bold">[T]</emphasis> By hand or by calculator or computer, approximate the solution using Euler’s Method at <m:math><m:mrow><m:mi>t</m:mi><m:mo>=</m:mo><m:mn>10</m:mn></m:mrow></m:math> using <m:math><m:mrow><m:mi>h</m:mi><m:mo>=</m:mo><m:mn>2</m:mn><m:mo>.</m:mo></m:mrow></m:math></para>
 </problem>
 </exercise>
 <exercise id="fs-id1170571021757">
 <problem id="fs-id1170571021759">
-<para id="fs-id1170571021761"><emphasis effect="bold">[T]</emphasis> By calculator or computer, approximate the solution using Euler’s Method at <m:math><m:mrow><m:mi>t</m:mi><m:mo>=</m:mo><m:mn>10</m:mn></m:mrow></m:math> using <m:math><m:mrow><m:mi>h</m:mi><m:mo>=</m:mo><m:mn>100</m:mn><m:mo>.</m:mo></m:mrow></m:math></para>
+<para id="fs-id1170571021761"><emphasis effect="bold">[T]</emphasis> By calculator or computer, approximate the solution using Euler’s Method at <m:math><m:mrow><m:mi>t</m:mi><m:mo>=</m:mo><m:mn>10</m:mn></m:mrow></m:math> using <m:math><m:mrow><m:mi>h</m:mi><m:mo>=</m:mo><m:mn>0.1</m:mn><m:mo>.</m:mo></m:mrow></m:math></para>
 </problem>
 <solution id="fs-id1170571021791">
 <para id="fs-id1170571021793"><m:math><m:mrow><m:mn>4.0741</m:mn><m:msup><m:mi>e</m:mi><m:mrow><m:mn>−10</m:mn></m:mrow></m:msup></m:mrow></m:math></para>
@@ -1116,7 +1116,7 @@ The equilibrium solutions are <m:math><m:mrow><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>
 </exercise>
 <exercise id="fs-id1170571021808">
 <problem id="fs-id1170571021810">
-<para id="fs-id1170571021812"><emphasis effect="bold">[T]</emphasis> Plot exact answer and each Euler approximation (for <m:math><m:mrow><m:mi>h</m:mi><m:mo>=</m:mo><m:mn>5</m:mn></m:mrow></m:math> and <m:math><m:mrow><m:mi>h</m:mi><m:mo>=</m:mo><m:mn>100</m:mn><m:mo stretchy="false">)</m:mo></m:mrow></m:math> at each <m:math><m:mi>h</m:mi></m:math> on the directional field. What do you notice?</para>
+<para id="fs-id1170571021812"><emphasis effect="bold">[T]</emphasis> Plot exact answer and each Euler approximation (for <m:math><m:mrow><m:mi>h</m:mi><m:mo>=</m:mo><m:mn>2</m:mn></m:mrow></m:math> and <m:math><m:mrow><m:mi>h</m:mi><m:mo>=</m:mo><m:mn>0.1</m:mn><m:mo stretchy="false">)</m:mo></m:mrow></m:math> at each <m:math><m:mi>h</m:mi></m:math> on the directional field. What do you notice?</para>
 </problem>
 </exercise>
 </section>
