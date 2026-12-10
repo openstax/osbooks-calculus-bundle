@@ -1284,31 +1284,7 @@ The graph is nonlinear, with minutes per mile increasing dramatically as vehicle
 </media>
 </problem>
 <solution id="fs-id1170572351520">
-<para id="fs-id1170572351522">Average acceleration is <m:math><m:mrow>
-<m:mo>&#8722;</m:mo>
-<m:mfrac><m:mrow><m:mn>0.7</m:mn></m:mrow>
-<m:mrow><m:mn>3</m:mn></m:mrow>
-</m:mfrac>
-<m:msup><m:mi>t</m:mi><m:mn>3</m:mn></m:msup>
-<m:mo>+</m:mo>
-<m:mfrac><m:mrow><m:mn>1.44</m:mn></m:mrow>
-<m:mrow><m:mn>2</m:mn></m:mrow>
-</m:mfrac>
-<m:msup><m:mi>t</m:mi><m:mn>2</m:mn></m:msup>
-<m:mo>+</m:mo>
-<m:mn>10.44</m:mn>
-<m:mi>t</m:mi>
-<m:msubsup><m:mo stretchy="true">|</m:mo><m:mn>0</m:mn><m:mn>5</m:mn></m:msubsup>
-<m:mo>=</m:mo>
-<m:mo>&#8722;</m:mo>
-<m:mfrac><m:mrow><m:mn>0.7</m:mn></m:mrow>
-<m:mrow><m:mn>3</m:mn></m:mrow>
-</m:mfrac>
-<m:mo>(</m:mo><m:msup><m:mn>5</m:mn><m:mn>3</m:mn></m:msup><m:mo>)</m:mo>
-<m:mo>+</m:mo>
-<m:mn>10.44</m:mn>
-<m:mo>(</m:mo><m:mn>5</m:mn><m:mo>)</m:mo><m:mo>≈</m:mo>
-<m:mn>41</m:mn></m:mrow></m:math> mph/s</para>
+<para id="fs-id1170572351522">Average acceleration is <m:math><m:mrow><m:mfrac><m:mn>1</m:mn><m:mn>5</m:mn></m:mfrac><m:mrow><m:mo>(</m:mo><m:mrow><m:mo>−</m:mo><m:mfrac><m:mn>0.7</m:mn><m:mn>3</m:mn></m:mfrac><m:msup><m:mi>t</m:mi><m:mn>3</m:mn></m:msup><m:mo>+</m:mo><m:mfrac><m:mn>1.44</m:mn><m:mn>2</m:mn></m:mfrac><m:msup><m:mi>t</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>10.44</m:mn><m:mi>t</m:mi></m:mrow><m:mo>)</m:mo></m:mrow><m:msubsup><m:mo stretchy="true">|</m:mo><m:mn>0</m:mn><m:mn>5</m:mn></m:msubsup><m:mo>=</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>5</m:mn></m:mfrac><m:mrow><m:mo>(</m:mo><m:mrow><m:mo>−</m:mo><m:mfrac><m:mn>0.7</m:mn><m:mn>3</m:mn></m:mfrac><m:mrow><m:mo>(</m:mo><m:msup><m:mn>5</m:mn><m:mn>3</m:mn></m:msup><m:mo>)</m:mo></m:mrow><m:mo>+</m:mo><m:mfrac><m:mn>1.44</m:mn><m:mn>2</m:mn></m:mfrac><m:mrow><m:mo>(</m:mo><m:msup><m:mn>5</m:mn><m:mn>2</m:mn></m:msup><m:mo>)</m:mo></m:mrow><m:mo>+</m:mo><m:mn>10.44</m:mn><m:mrow><m:mo>(</m:mo><m:mn>5</m:mn><m:mo>)</m:mo></m:mrow></m:mrow><m:mo>)</m:mo></m:mrow><m:mo>≈</m:mo><m:mn>8.2067</m:mn></m:mrow></m:math> mph/s.</para>
 </solution>
 </exercise>
 <exercise id="fs-id1170571638063">
