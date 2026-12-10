@@ -715,7 +715,7 @@
 <para id="fs-id1167794047771"><media id="fs-id1170572589192" alt="A graph of the given function over the interval -1 to 1 set up for a left endpoint approximation. It is an underestimate since the function is increasing. Ten rectangles are shown for isual clarity, but this behavior persists for more rectangles.">
 <image mime-type="image/jpeg" src="../../media/CNX_Calc_Figure_05_01_211.jpg"/>
 </media><newline/>
-<m:math><m:msub><m:mi>L</m:mi><m:mrow><m:mn>100</m:mn></m:mrow></m:msub><m:mo>=</m:mo><m:mn>3.555</m:mn><m:mo>,</m:mo><m:msub><m:mi>R</m:mi><m:mrow><m:mn>100</m:mn></m:mrow></m:msub><m:mo>=</m:mo><m:mn>3.670</m:mn></m:math> The plot shows that the left Riemann sum is an underestimate because the function is increasing. Ten rectangles are shown for visual clarity. This behavior persists for more rectangles.</para>
+<m:math><m:msub><m:mi>L</m:mi><m:mrow><m:mn>100</m:mn></m:mrow></m:msub><m:mo>=</m:mo><m:mn>3.555</m:mn><m:mo>,</m:mo><m:msub><m:mi>R</m:mi><m:mrow><m:mn>100</m:mn></m:mrow></m:msub><m:mo>=</m:mo><m:mn>3.700</m:mn></m:math> The plot shows that the left Riemann sum is an underestimate because the function is increasing. Ten rectangles are shown for visual clarity. This behavior persists for more rectangles.</para>
 </solution>
 </exercise>
 <exercise id="fs-id1170572589240">
