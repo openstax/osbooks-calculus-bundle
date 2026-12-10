@@ -696,7 +696,7 @@
 <para id="fs-id1167793706035">Let <m:math><m:mrow><m:mstyle mathvariant="bold" mathsize="normal"><m:mtext>v</m:mtext></m:mstyle><m:mo stretchy="false">(</m:mo><m:mi>x</m:mi><m:mo>,</m:mo><m:mi>y</m:mi><m:mo>,</m:mo><m:mi>z</m:mi><m:mo stretchy="false">)</m:mo><m:mo>=</m:mo><m:mrow><m:mo>〈</m:mo><m:mrow><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mi>y</m:mi><m:mn>2</m:mn></m:msup><m:mo>,</m:mo><m:mi>z</m:mi><m:mo>,</m:mo><m:mn>4</m:mn><m:mi>y</m:mi></m:mrow><m:mo>〉</m:mo></m:mrow></m:mrow></m:math> m/sec represent a velocity field of a fluid with constant density 100 kg/m<sup>3</sup>. Let <emphasis effect="italics">S</emphasis> be the half-cylinder <m:math><m:mrow><m:mstyle mathvariant="bold" mathsize="normal"><m:mtext>r</m:mtext></m:mstyle><m:mo stretchy="false">(</m:mo><m:mi>u</m:mi><m:mo>,</m:mo><m:mi>v</m:mi><m:mo stretchy="false">)</m:mo><m:mo>=</m:mo><m:mrow><m:mo>〈</m:mo><m:mrow><m:mtext>cos</m:mtext><m:mspace width="0.2em"/><m:mi>u</m:mi><m:mo>,</m:mo><m:mtext>sin</m:mtext><m:mspace width="0.2em"/><m:mi>u</m:mi><m:mo>,</m:mo><m:mi>v</m:mi></m:mrow><m:mo>〉</m:mo></m:mrow><m:mo>,</m:mo><m:mn>0</m:mn><m:mo>≤</m:mo><m:mi>u</m:mi><m:mo>≤</m:mo><m:mi>π</m:mi><m:mo>,</m:mo><m:mn>0</m:mn><m:mo>≤</m:mo><m:mi>v</m:mi><m:mo>≤</m:mo><m:mn>2</m:mn></m:mrow></m:math> oriented outward. Calculate the mass flux of the fluid across <emphasis effect="italics">S</emphasis>.</para>
 </problem>
 <solution id="fs-id1167794212219">
-<para id="fs-id1167794212221">400 kg/sec/m</para>
+<para id="fs-id1167794212221">400 kg/sec</para>
 </solution>
 <commentary id="fs-id1167794212225" type="hint">
 <title>Hint</title>
